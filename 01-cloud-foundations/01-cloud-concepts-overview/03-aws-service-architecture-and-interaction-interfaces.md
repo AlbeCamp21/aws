@@ -15,9 +15,9 @@ This document specifies how Amazon Web Services (AWS) exposes cloud infrastructu
 
 * **What it is:** A **web service** is any software component exposed over the public internet or a private network (intranet) that processes client-server Application Programming Interface (API) interactions using standardized, platform-independent serialization formats.
 * **How it works:**
-* **Standardized Serialization:** Request and response payloads use structured text formats—specifically **JSON (JavaScript Object Notation)** or **XML (Extensible Markup Language)**—transmitted over HTTP/HTTPS.
-* **Platform Independence:** Because communication occurs exclusively over standardized network protocols and data formats, the web service is decoupled from the client's operating system (Linux, macOS, Windows) and programming language (Python, Java, Go, C#, TypeScript).
-* **Self-Describing and Discoverable:** Web services publish machine-readable interface definitions specifying available endpoints, operations, required parameters, and response schemas, enabling automated client SDK generation and service discovery.
+    * **Standardized Serialization:** Request and response payloads use structured text formats—specifically **JSON (JavaScript Object Notation)** or **XML (Extensible Markup Language)**—transmitted over HTTP/HTTPS.
+    * **Platform Independence:** Because communication occurs exclusively over standardized network protocols and data formats, the web service is decoupled from the client's operating system (Linux, macOS, Windows) and programming language (Python, Java, Go, C#, TypeScript).
+    * **Self-Describing and Discoverable:** Web services publish machine-readable interface definitions specifying available endpoints, operations, required parameters, and response schemas, enabling automated client SDK generation and service discovery.
 
 
 * **How AWS applies this model:** AWS operates as a secure, globally distributed collection of cloud-based web services. Every provisioning action (launching compute, creating storage, updating network routes) and data-plane operation (reading/writing objects or database items) is an authenticated HTTPS request against an AWS REST API endpoint.
@@ -157,14 +157,14 @@ with open("batch.json", "rb") as payload:
 
 * **Console Feature-Parity Lag (Exam Trap):** The **AWS REST API** is the authoritative control plane for AWS. When AWS launches a new service capability, it is exposed immediately via the REST API, **AWS CLI**, and **AWS SDKs**, whereas the **AWS Management Console** may not expose every newly launched parameter in its GUI immediately upon release.
 * **Container vs. Serverless vs. PaaS Boundaries (High-Frequency Confusion):**
-* **AWS Lambda** executes event-driven functions with zero server or container-cluster management.
-* **AWS Elastic Beanstalk** is a managed PaaS orchestration layer for web applications that still provisions underlying AWS compute resources.
-* **Amazon ECS** and **Amazon EKS** are container *orchestrators*, while **AWS Fargate** is the *serverless compute engine* that runs containers for ECS and EKS without customer-managed EC2 worker nodes.
+    * **AWS Lambda** executes event-driven functions with zero server or container-cluster management.
+    * **AWS Elastic Beanstalk** is a managed PaaS orchestration layer for web applications that still provisions underlying AWS compute resources.
+    * **Amazon ECS** and **Amazon EKS** are container *orchestrators*, while **AWS Fargate** is the *serverless compute engine* that runs containers for ECS and EKS without customer-managed EC2 worker nodes.
 
 
 * **Hybrid Compute Directionality (`AWS Outposts` vs. `VMware Cloud on AWS`):**
-* **AWS Outposts** extends physical AWS-managed hardware racks *into the customer's on-premises data center*.
-* **VMware Cloud on AWS** runs the customer's VMware virtualization stack *inside AWS data centers* to migrate existing on-premises VMware workloads.
+    * **AWS Outposts** extends physical AWS-managed hardware racks *into the customer's on-premises data center*.
+    * **VMware Cloud on AWS** runs the customer's VMware virtualization stack *inside AWS data centers* to migrate existing on-premises VMware workloads.
 
 
 * **Protocol Independence of Web Services:** AWS web services are not coupled to any client OS or programming language; any HTTP/HTTPS client capable of signing requests and serializing **JSON** or **XML** can invoke AWS APIs directly even without an official SDK.
