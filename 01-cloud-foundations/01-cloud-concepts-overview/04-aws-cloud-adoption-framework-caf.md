@@ -5,7 +5,7 @@ This document details the operational structure of the **AWS Cloud Adoption Fram
 ## Table of Contents
 
 * Organizational Alignment Mechanics: People, Processes, and Technology
-* AWS CAF Structural Hierarchy and Gap-Analysis Workflow¿
+* AWS CAF Structural Hierarchy and Gap-Analysis Workflow
 * Business-Focused Perspectives: Business, People, and Governance
 * Technology-Focused Perspectives: Platform, Security, and Operations
 * AWS CAF Six Perspectives Master Matrix
@@ -18,9 +18,9 @@ Cloud adoption is not an instantaneous technical cutover. Migrating workloads to
 
 * **Why Technology-Only Migration Fails:** Replicating servers into AWS without updating procurement workflows, financial tracking, staff training, and incident-response procedures results in unmonitored cloud spend, misconfigured security boundaries, and operational bottlenecks.
 * **State-Transition Requirement:** Business and IT leadership must explicitly model three states before executing large-scale migrations:
-1. **Current State:** Baseline inventory of existing infrastructure, organizational roles, skill proficiencies, and operational processes.
-2. **Target State:** Defined cloud architecture, operating model, and measurable business outcomes required post-migration.
-3. **Transition Path:** Prioritized skill development, process redesign, and cross-departmental alignment required to close the delta between current and target states.
+    1. **Current State:** Baseline inventory of existing infrastructure, organizational roles, skill proficiencies, and operational processes.
+    2. **Target State:** Defined cloud architecture, operating model, and measurable business outcomes required post-migration.
+    3. **Transition Path:** Prioritized skill development, process redesign, and cross-departmental alignment required to close the delta between current and target states.
 
 
 * **Cross-Organizational Participation:** Stakeholders inside IT (architecture, security, operations) and outside IT (finance, HR, legal/licensing, executive leadership) must jointly execute changes across the entire IT lifecycle.
@@ -29,10 +29,10 @@ Cloud adoption is not an instantaneous technical cutover. Migrating workloads to
 
 * **What it is:** A structured guidance methodology created by AWS to help organizations identify skill and process deficiencies and build an organization-wide, lifecycle-spanning cloud adoption plan.
 * **How it works:**
-1. **Perspectives (Top Level):** AWS CAF organizes guidance into **six focus areas**—three centered on **business capabilities** (**Business**, **People**, **Governance**) and three centered on **technical capabilities** (**Platform**, **Security**, **Operations**).
-2. **Capabilities (Functional Level):** Each Perspective decomposes into discrete **Capabilities** representing specific operational responsibilities owned or managed by functionally related stakeholders.
-3. **Gap Identification:** Stakeholders evaluate current organizational maturity against each Capability to pinpoint missing skills, manual processes, or governance blind spots.
-4. **Prescriptive Workstreams:** Identified gaps are converted into concrete, sequenced action plans (workstreams) that drive repeatable migration execution.
+    1. **Perspectives (Top Level):** AWS CAF organizes guidance into **six focus areas**—three centered on **business capabilities** (**Business**, **People**, **Governance**) and three centered on **technical capabilities** (**Platform**, **Security**, **Operations**).
+    2. **Capabilities (Functional Level):** Each Perspective decomposes into discrete **Capabilities** representing specific operational responsibilities owned or managed by functionally related stakeholders.
+    3. **Gap Identification:** Stakeholders evaluate current organizational maturity against each Capability to pinpoint missing skills, manual processes, or governance blind spots.
+    4. **Prescriptive Workstreams:** Identified gaps are converted into concrete, sequenced action plans (workstreams) that drive repeatable migration execution.
 
 
 
@@ -76,10 +76,10 @@ flowchart TB
 * **Primary Objective:** Ensure IT strategy and cloud investments align directly with business requirements and can be traced to demonstrable, measurable business outcomes.
 * **Key Stakeholders:** Business managers, Finance managers, Budget owners, Strategy stakeholders.
 * **Core Capabilities:**
-* **IT Finance:** Adapting financial planning, budgeting, and cost-tracking models from static hardware procurement to variable cloud consumption.
-* **IT Strategy:** Defining how cloud adoption supports long-term organizational growth, market responsiveness, and competitive positioning.
-* **Benefits Realization:** Establishing quantifiable metrics to validate that cloud investments deliver expected business value and ROI.
-* **Business Risk Management:** Identifying and mitigating commercial, financial, and strategic risks associated with cloud transition.
+    * **IT Finance:** Adapting financial planning, budgeting, and cost-tracking models from static hardware procurement to variable cloud consumption.
+    * **IT Strategy:** Defining how cloud adoption supports long-term organizational growth, market responsiveness, and competitive positioning.
+    * **Benefits Realization:** Establishing quantifiable metrics to validate that cloud investments deliver expected business value and ROI.
+    * **Business Risk Management:** Identifying and mitigating commercial, financial, and strategic risks associated with cloud transition.
 
 
 
@@ -88,11 +88,11 @@ flowchart TB
 * **Primary Objective:** Evaluate organizational structures, functional roles, skill requirements, and internal processes to prioritize technical training, staffing, and organizational change management for an agile cloud operating model.
 * **Key Stakeholders:** Human Resources (HR), Staffing managers, People managers.
 * **Core Capabilities:**
-* **Resource Management:** Forecasting cloud staffing needs, recruiting specialized talent, and allocating personnel across migration workstreams.
-* **Incentive Management:** Aligning compensation, recognition, and performance incentives with cloud adoption objectives.
-* **Career Management:** Defining updated role descriptions and career progression paths for cloud engineering, architecture, and operations roles.
-* **Training Management:** Designing structured technical upskilling and certification programs to close identified cloud competency gaps.
-* **Organizational Change Management:** Managing cultural transition, communication plans, and cross-team operating model adjustments.
+    * **Resource Management:** Forecasting cloud staffing needs, recruiting specialized talent, and allocating personnel across migration workstreams.
+    * **Incentive Management:** Aligning compensation, recognition, and performance incentives with cloud adoption objectives.
+    * **Career Management:** Defining updated role descriptions and career progression paths for cloud engineering, architecture, and operations roles.
+    * **Training Management:** Designing structured technical upskilling and certification programs to close identified cloud competency gaps.
+    * **Organizational Change Management:** Managing cultural transition, communication plans, and cross-team operating model adjustments.
 
 
 
@@ -101,10 +101,10 @@ flowchart TB
 * **Primary Objective:** Ensure organizational skills and processes align IT strategy and goals with business strategy and goals to maximize business value from IT investments and minimize business risks.
 * **Key Stakeholders:** Chief Information Officer (CIO), Program managers, Enterprise architects, Business analysts, Portfolio managers.
 * **Core Capabilities:**
-* **Portfolio Management:** Evaluating, prioritizing, and governing the organization's application and infrastructure portfolio for cloud migration.
-* **Program and Project Management:** Coordinating cross-functional migration schedules, milestones, dependencies, and delivery execution.
-* **Business Performance Measurement:** Defining KPIs and operational scorecards that measure how IT delivery impacts business performance.
-* **License Management:** Tracking software vendor licensing terms, entitlement portability (e.g., BYOL), and compliance during cloud transitions.
+    * **Portfolio Management:** Evaluating, prioritizing, and governing the organization's application and infrastructure portfolio for cloud migration.
+    * **Program and Project Management:** Coordinating cross-functional migration schedules, milestones, dependencies, and delivery execution.
+    * **Business Performance Measurement:** Defining KPIs and operational scorecards that measure how IT delivery impacts business performance.
+    * **License Management:** Tracking software vendor licensing terms, entitlement portability (e.g., BYOL), and compliance during cloud transitions.
 
 
 
@@ -115,12 +115,12 @@ flowchart TB
 * **Primary Objective:** Understand and communicate the architecture of IT systems and their interdependencies, and define the target-state cloud environment in detail using repeatable principles and patterns for new deployments and on-premises migrations.
 * **Key Stakeholders:** Chief Technology Officer (CTO), IT managers, Solutions architects.
 * **Core Capabilities:**
-* **Compute Provisioning:** Designing target-state compute topologies, sizing patterns, and deployment standards.
-* **Network Provisioning:** Architecting virtual network isolation, hybrid connectivity, routing, and traffic distribution topologies.
-* **Storage Provisioning:** Selecting and standardizing object, block, and file storage architectures aligned with durability and throughput requirements.
-* **Database Provisioning:** Defining relational, non-relational, and analytical database architectures and migration patterns.
-* **Systems and Solution Architecture:** Documenting end-to-end system blueprints, component interfaces, and architectural standards.
-* **Application Development:** Establishing cloud-native development, build, and deployment patterns for software engineering teams.
+    * **Compute Provisioning:** Designing target-state compute topologies, sizing patterns, and deployment standards.
+    * **Network Provisioning:** Architecting virtual network isolation, hybrid connectivity, routing, and traffic distribution topologies.
+    * **Storage Provisioning:** Selecting and standardizing object, block, and file storage architectures aligned with durability and throughput requirements.
+    * **Database Provisioning:** Defining relational, non-relational, and analytical database architectures and migration patterns.
+    * **Systems and Solution Architecture:** Documenting end-to-end system blueprints, component interfaces, and architectural standards.
+    * **Application Development:** Establishing cloud-native development, build, and deployment patterns for software engineering teams.
 
 
 
@@ -129,11 +129,11 @@ flowchart TB
 * **Primary Objective:** Ensure the organization meets its security objectives across visibility, auditability, control, and agility by structuring the selection and implementation of technical security controls.
 * **Key Stakeholders:** Chief Information Security Officer (CISO), IT security managers, IT security analysts.
 * **Core Capabilities:**
-* **Identity and Access Management:** Enforcing centralized authentication, least-privilege authorization, and credential lifecycle governance.
-* **Detective Control:** Implementing continuous logging, auditing, and telemetry inspection to identify unauthorized activity or configuration drift.
-* **Infrastructure Security:** Hardening network perimeters, virtual subnets, compute hosts, and host-level access controls.
-* **Data Protection:** Applying encryption in transit and at rest, key management, and data classification controls.
-* **Incident Response:** Establishing automated and procedural workflows to detect, contain, investigate, and remediate security events.
+    * **Identity and Access Management:** Enforcing centralized authentication, least-privilege authorization, and credential lifecycle governance.
+    * **Detective Control:** Implementing continuous logging, auditing, and telemetry inspection to identify unauthorized activity or configuration drift.
+    * **Infrastructure Security:** Hardening network perimeters, virtual subnets, compute hosts, and host-level access controls.
+    * **Data Protection:** Applying encryption in transit and at rest, key management, and data classification controls.
+    * **Incident Response:** Establishing automated and procedural workflows to detect, contain, investigate, and remediate security events.
 
 
 
@@ -142,13 +142,13 @@ flowchart TB
 * **Primary Objective:** Define how daily, quarterly, and annual IT operations execute in alignment with business operations, establishing standard operating procedures, technical training, and process updates for sustained cloud execution.
 * **Key Stakeholders:** IT operations managers, IT support managers.
 * **Core Capabilities:**
-* **Service Monitoring:** Tracking infrastructure availability, health checks, and service-level operational telemetry.
-* **Application Performance Monitoring:** Measuring application latency, error rates, throughput, and end-user transaction performance.
-* **Resource Inventory Management:** Maintaining an accurate, automated catalog of deployed cloud resources and configuration states.
-* **Release Management / Change Management:** Governing deployment pipelines, controlled rollouts, and rollback procedures to minimize service disruption.
-* **Reporting and Analytics:** Generating operational health, SLA adherence, and capacity trend reports for stakeholders.
-* **Business Continuity / Disaster Recovery:** Designing and validating backup schedules, failover procedures, and recovery time/point objectives (RTO/RPO).
-* **IT Service Catalog:** Publishing standardized, pre-approved IT infrastructure and application offerings for self-service internal consumption.
+    * **Service Monitoring:** Tracking infrastructure availability, health checks, and service-level operational telemetry.
+    * **Application Performance Monitoring:** Measuring application latency, error rates, throughput, and end-user transaction performance.
+    * **Resource Inventory Management:** Maintaining an accurate, automated catalog of deployed cloud resources and configuration states.
+    * **Release Management / Change Management:** Governing deployment pipelines, controlled rollouts, and rollback procedures to minimize service disruption.
+    * **Reporting and Analytics:** Generating operational health, SLA adherence, and capacity trend reports for stakeholders.
+    * **Business Continuity / Disaster Recovery:** Designing and validating backup schedules, failover procedures, and recovery time/point objectives (RTO/RPO).
+    * **IT Service Catalog:** Publishing standardized, pre-approved IT infrastructure and application offerings for self-service internal consumption.
 
 
 
@@ -200,20 +200,20 @@ flowchart LR
 ## Key Architectural Trade-Offs & Technical Edge Cases
 
 * **Business vs. Governance Perspective Trap:** Both belong to the Business Capabilities domain, but their boundaries are distinct:
-* **Business Perspective** = *IT Finance, IT Strategy, Benefits Realization, Business Risk Management* (owned by Finance/Budget/Strategy leaders).
-* **Governance Perspective** = *Portfolio Management, Program/Project Management, Business Performance Measurement, License Management* (owned by the CIO, Enterprise Architects, and Portfolio Managers).
+    * **Business Perspective** = *IT Finance, IT Strategy, Benefits Realization, Business Risk Management* (owned by Finance/Budget/Strategy leaders).
+    * **Governance Perspective** = *Portfolio Management, Program/Project Management, Business Performance Measurement, License Management* (owned by the CIO, Enterprise Architects, and Portfolio Managers).
 
 
 * **Governance vs. Security Perspective Trap:** Never assign technical security controls (IAM, detective controls, infrastructure hardening, encryption, incident response) to **Governance**. Those capabilities reside exclusively in the **Security Perspective** under the Technical Capabilities domain.
 * **Platform vs. Operations Perspective Trap:** Use the *design/build vs. run/sustain* boundary to separate these two technical perspectives:
-* **Platform** defines *what* the target-state architecture looks like (Compute, Network, Storage, Database provisioning, Solution Architecture, App Dev).
-* **Operations** defines *how* the running environment is operated daily, quarterly, and annually (Monitoring, APM, Inventory, Release/Change Management, Reporting, Business Continuity/DR, IT Service Catalog).
+    * **Platform** defines *what* the target-state architecture looks like (Compute, Network, Storage, Database provisioning, Solution Architecture, App Dev).
+    * **Operations** defines *how* the running environment is operated daily, quarterly, and annually (Monitoring, APM, Inventory, Release/Change Management, Reporting, Business Continuity/DR, IT Service Catalog).
 
 
 * **AWS CAF vs. AWS Well-Architected Framework Trap:**
-* **AWS CAF** addresses **organizational readiness and cloud migration planning** across **6 Perspectives** (*Business, People, Governance, Platform, Security, Operations*).
-* **AWS Well-Architected Framework** (covered in Module 9) evaluates **technical workload design quality** across **6 Pillars** (*Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability*).
-* Do not mix CAF Perspectives with Well-Architected Pillars on certification exams—for example, *Reliability* and *Cost Optimization* are Well-Architected Pillars, whereas *Governance* and *People* are AWS CAF Perspectives.
+    * **AWS CAF** addresses **organizational readiness and cloud migration planning** across **6 Perspectives** (*Business, People, Governance, Platform, Security, Operations*).
+    * **AWS Well-Architected Framework** (covered in Module 9) evaluates **technical workload design quality** across **6 Pillars** (*Operational Excellence, Security, Reliability, Performance Efficiency, Cost Optimization, Sustainability*).
+    * Do not mix CAF Perspectives with Well-Architected Pillars on certification exams—for example, *Reliability* and *Cost Optimization* are Well-Architected Pillars, whereas *Governance* and *People* are AWS CAF Perspectives.
 
 
 
