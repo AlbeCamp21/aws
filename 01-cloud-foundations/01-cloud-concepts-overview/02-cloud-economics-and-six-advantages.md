@@ -151,8 +151,8 @@ Consider a workload with fluctuating compute demand—such as an e-commerce plat
 ## Key Architectural Trade-Offs & Technical Edge Cases
 
 * **Agility vs. Elasticity (High-Frequency Exam Distinction):**
-* **Elasticity** (*Advantage 3 — Stop guessing capacity*) is the ability to dynamically scale running infrastructure up/out and down/in to match fluctuating workload demand.
-* **Agility** (*Advantage 4 — Increase speed and agility*) is the ability to rapidly provision new IT resources in minutes instead of weeks, reducing the time and cost required to develop, test, and experiment.
+    * **Elasticity** (*Advantage 3 — Stop guessing capacity*) is the ability to dynamically scale running infrastructure up/out and down/in to match fluctuating workload demand.
+    * **Agility** (*Advantage 4 — Increase speed and agility*) is the ability to rapidly provision new IT resources in minutes instead of weeks, reducing the time and cost required to develop, test, and experiment.
 
 
 * **CapEx-to-OpEx vs. Massive Economies of Scale:**
