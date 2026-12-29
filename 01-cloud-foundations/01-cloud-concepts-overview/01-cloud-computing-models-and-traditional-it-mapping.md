@@ -258,14 +258,14 @@ flowchart TB
 * **Private Cloud vs. Public Cloud Economics (Exam Trap):** An on-premises deployment using virtualization tools ("private cloud") is **not** equivalent to public cloud computing. It provides dedicated local hardware isolation, but forfeits pay-as-you-go elasticity, rapid global deployment, and massive economies of scale.
 * **IaaS vs. PaaS Boundary on AWS (EC2 vs. Elastic Beanstalk):** **Amazon EC2** is strictly **IaaS**—the customer owns guest OS patching, runtime configuration, and scaling setup. **AWS Elastic Beanstalk** operates as a **PaaS** orchestration layer that abstracts provisioning, load balancing, and OS/runtime management while still provisioning underlying EC2 instances inside the customer's account.
 * **Storage Primitive Mapping Precision (EBS vs. EFS vs. S3):**
-* Do **not** map **Amazon S3** to SAN or NAS. S3 is **object storage** accessed over HTTP/HTTPS APIs and cannot be natively mounted as a bootable OS block volume or standard POSIX file system.
-* Map **DAS/SAN** (block storage) to **Amazon EBS**, and map **NAS** (shared network file storage) to **Amazon EFS**.
+  * Do **not** map **Amazon S3** to SAN or NAS. S3 is **object storage** accessed over HTTP/HTTPS APIs and cannot be natively mounted as a bootable OS block volume or standard POSIX file system.
+  * Map **DAS/SAN** (block storage) to **Amazon EBS**, and map **NAS** (shared network file storage) to **Amazon EFS**.
 
 
 * **Scope Boundaries Across Mapped Primitives:**
-* **Global:** AWS IAM.
-* **Regional:** Amazon VPC, AMIs, Amazon S3 buckets, Amazon EFS, Elastic Load Balancing, Amazon RDS (service control plane).
-* **Availability Zone (AZ):** Individual Amazon EC2 instances and Amazon EBS volumes (an EBS volume can only attach to an EC2 instance within the same AZ).
+  * **Global:** AWS IAM.
+  * **Regional:** Amazon VPC, AMIs, Amazon S3 buckets, Amazon EFS, Elastic Load Balancing, Amazon RDS (service control plane).
+  * **Availability Zone (AZ):** Individual Amazon EC2 instances and Amazon EBS volumes (an EBS volume can only attach to an EC2 instance within the same AZ).
 
 
 * **Hybrid vs. All-in Cloud Decision Rule:** Choose **Hybrid** only when concrete technical, latency, regulatory, or phased-migration constraints require active integration with on-premises systems; otherwise, **Cloud (All-in)** eliminates dual-environment network complexity and maximizes operational elasticity.
