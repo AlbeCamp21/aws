@@ -156,8 +156,8 @@ Consider a workload with fluctuating compute demand—such as an e-commerce plat
 
 
 * **CapEx-to-OpEx vs. Massive Economies of Scale:**
-* Choose **Trade CapEx for Variable Expense** when the scenario emphasizes avoiding upfront hardware investment and paying only for what is consumed.
-* Choose **Massive Economies of Scale** when the scenario emphasizes lower variable unit prices resulting from AWS aggregating consumption across hundreds of thousands of customers.
+    * Choose **Trade CapEx for Variable Expense** when the scenario emphasizes avoiding upfront hardware investment and paying only for what is consumed.
+    * Choose **Massive Economies of Scale** when the scenario emphasizes lower variable unit prices resulting from AWS aggregating consumption across hundreds of thousands of customers.
 
 
 * **Cloud Cost Anti-Pattern (Static 24/7 Peak Provisioning):** Migrating a variable workload to AWS while keeping peak-sized EC2 instances running 24/7 negates Advantage 3 and often costs *more* than an amortized on-premises server. Variable workloads only realize cloud cost efficiency when compute capacity is scaled down or terminated during idle intervals.
