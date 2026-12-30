@@ -85,7 +85,7 @@ Several foundational networking, security, billing, and orchestration services c
 
 * **Amazon VPC:** Logical network isolation and virtual network definition.
 * **AWS Identity and Access Management (IAM):** Centralized user, group, role, and permission control.
-* **Consolidated Billing (AWS Organizations):** Unified multi-account billing and volume discount aggregation (detailed in `02-aws-[invalid URL]`).
+* **Consolidated Billing (AWS Organizations):** Unified multi-account billing and volume discount aggregation.
 * **AWS Elastic Beanstalk**, **AWS CloudFormation**, **Automatic Scaling**, and **AWS OpsWorks:** Application deployment, Infrastructure as Code (IaC), elastic scaling, and configuration orchestration engines.
 
 > [!WARNING]
@@ -194,7 +194,7 @@ flowchart TB
 
 
 > [!NOTE]
-> The **AWS Pricing Calculator** models *projected costs of planned architectures*. Analyzing *actual historical account spend* and live billing forecasts is handled by **AWS Cost Explorer** and **AWS Budgets** (covered in `[invalid URL]`).
+> The **AWS Pricing Calculator** models *projected costs of planned architectures*. Analyzing *actual historical account spend* and live billing forecasts is handled by **AWS Cost Explorer** and **AWS Budgets**.
 
 ## Key Architectural Trade-Offs & Technical Edge Cases
 

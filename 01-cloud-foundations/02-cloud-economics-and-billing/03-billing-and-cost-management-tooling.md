@@ -151,7 +151,7 @@ aws ce get-cost-and-usage \
 
 ### Why Cost Explorer Instead of AWS Pricing Calculator
 
-* **Historical vs. Greenfield Inputs:** Cost Explorer models future spend strictly by extrapolating from **existing historical account consumption**. It cannot estimate the cost of a net-new, undeployed architecture—that requires the **AWS Pricing Calculator** (covered in `01-aws-pricing-mechanics-and-[invalid URL]`).
+* **Historical vs. Greenfield Inputs:** Cost Explorer models future spend strictly by extrapolating from **existing historical account consumption**. It cannot estimate the cost of a net-new, undeployed architecture—that requires the **AWS Pricing Calculator**.
 
 ### Where, When, and Anti-Patterns
 
